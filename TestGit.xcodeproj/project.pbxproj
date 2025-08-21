@@ -8,6 +8,7 @@
 
 /* Begin PBXFileReference section */
 		CC21E9702E5758BA0028A91E /* TestGit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TestGit.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CC21E99D2E5758F20028A91E /* TestSubGit.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = TestSubGit.xcodeproj; path = TestSubgit/TestSubGit/TestSubGit.xcodeproj; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -45,6 +46,7 @@
 		CC21E9672E5758BA0028A91E = {
 			isa = PBXGroup;
 			children = (
+				CC21E99D2E5758F20028A91E /* TestSubGit.xcodeproj */,
 				CC21E9722E5758BA0028A91E /* TestGit */,
 				CC21E9712E5758BA0028A91E /* Products */,
 			);
@@ -54,6 +56,13 @@
 			isa = PBXGroup;
 			children = (
 				CC21E9702E5758BA0028A91E /* TestGit.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CC21E99E2E5758F20028A91E /* Products */ = {
+			isa = PBXGroup;
+			children = (
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -110,6 +119,12 @@
 			preferredProjectObjectVersion = 77;
 			productRefGroup = CC21E9712E5758BA0028A91E /* Products */;
 			projectDirPath = "";
+			projectReferences = (
+				{
+					ProductGroup = CC21E99E2E5758F20028A91E /* Products */;
+					ProjectRef = CC21E99D2E5758F20028A91E /* TestSubGit.xcodeproj */;
+				},
+			);
 			projectRoot = "";
 			targets = (
 				CC21E96F2E5758BA0028A91E /* TestGit */,
